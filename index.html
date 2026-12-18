@@ -1,451 +1,212 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta name="description" content="Website Development, Mobile App Development & Digital Marketing">
-
-<meta name="keywords" content="Website Development, Mobile App Development, SEO, Digital Marketing">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdBoost Technologies | Website, Mobile App &amp; Digital Marketing</title>
+<meta name="description" content="AdBoost Technologies helps businesses grow with professional website development, mobile app development, digital marketing, SEO and social media marketing. Contact us on WhatsApp.">
+<meta name="keywords" content="AdBoost Technologies, website development, mobile app development, digital marketing, SEO, social media marketing">
 <meta name="author" content="AdBoost Technologies">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AdBoost Technologies LTD</title>
-
-  <!-- AOS Animations -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
-  <!-- FontAwesome for icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
-
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
-      color: #fff;
-      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
-      overflow-x: hidden;
-    }
-
-    /* Particles background */
-    #particles-js {
-      position: fixed;
-      width: 100%;
-      height: 100%;
-      top: 0;
-      left: 0;
-      z-index: -1;
-    }
-
-    /* Header */
-    header {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px 40px;
-      background: rgba(0,0,0,0.6);
-      backdrop-filter: blur(8px);
-      animation: slideDown 1.2s ease-in-out;
-      flex-wrap: wrap;
-    }
-    header img {
-      max-width: 140px;
-      margin-right: 20px;
-      transition: transform 0.6s ease;
-    }
-    header img:hover {
-      transform: rotate(10deg) scale(1.1);
-    }
-    .header-text {
-      text-align: center;
-      flex: 1;
-    }
-    .header-text h1 {
-      margin: 0;
-      font-size: 36px;
-      background: linear-gradient(45deg, #00c6ff, #0072ff, #00ff88);
-      background-size: 300% 300%;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: shine 6s infinite linear;
-    }
-    .header-text p {
-      margin: 5px 0 0;
-      font-size: 16px;
-      color: #ddd;
-    }
-
-    /* Navigation */
-    nav {
-      background: #111;
-      display: flex;
-      justify-content: center;
-    }
-    nav a {
-      color: #fff;
-      padding: 15px 25px;
-      text-decoration: none;
-      transition: 0.3s;
-    }
-    nav a:hover {
-      background: #007bff;
-      transform: scale(1.1);
-    }
-
-    /* Hero Section */
-    .hero {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      height: 70vh;
-      background: rgba(0,0,0,0.3);
-    }
-    .hero h2 {
-      font-size: 48px;
-      background: linear-gradient(45deg, #ff4b1f, #1fddff);
-      background-size: 300% 300%;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: shine 5s linear infinite;
-      margin: 0;
-    }
-    .hero p {
-      font-size: 20px;
-      margin-top: 10px;
-      color: #fff;
-    }
-    .hero button {
-      margin-top: 20px;
-      padding: 15px 35px;
-      font-size: 18px;
-      background: linear-gradient(45deg, #00ff88, #0072ff);
-      border-radius: 30px;
-      border: none;
-      cursor: pointer;
-      transition: transform 0.3s;
-    }
-    .hero button:hover {
-      transform: scale(1.1);
-      background: linear-gradient(45deg, #00c6ff, #00ff88);
-    }
-
-    /* Containers */
-    .container {
-      width: 90%;
-      max-width: 1200px;
-      margin: 50px auto;
-      text-align: center;
-    }
-
-    /* Services Section */
-    .services {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 25px;
-      justify-content: center;
-    }
-    .service {
-      background: rgba(255,255,255,0.1);
-      border-radius: 20px;
-      padding: 30px;
-      width: 300px;
-      color: #fff;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
-      transition: transform 0.5s, box-shadow 0.5s;
-    }
-    .service h3 {
-      color: #00ffcc;
-      margin-bottom: 15px;
-    }
-    .service:hover {
-      transform: translateY(-10px) scale(1.05);
-      box-shadow: 0 15px 30px rgba(0,0,0,0.5);
-    }
-
-    /* Stats */
-    .stats {
-      display: flex;
-      justify-content: space-around;
-      flex-wrap: wrap;
-      margin-top: 50px;
-    }
-    .stat {
-      margin: 20px;
-      font-size: 36px;
-      color: #00ffcc;
-    }
-    .stat span {
-      display: block;
-      font-size: 16px;
-      color: #fff;
-      margin-top: 5px;
-    }
-
-    /* About Section */
-    #about p {
-      max-width: 800px;
-      margin: 20px auto;
-      font-size: 18px;
-      line-height: 1.6;
-      color: #fff;
-    }
-
-    /* Testimonials */
-    .testimonials {
-      margin-top: 50px;
-    }
-    .testimonial-card {
-      background: rgba(255,255,255,0.1);
-      padding: 30px;
-      border-radius: 20px;
-      width: 300px;
-      margin: 20px;
-      display: inline-block;
-      transition: transform 0.5s;
-    }
-    .testimonial-card:hover {
-      transform: scale(1.05) translateY(-10px);
-      box-shadow: 0 15px 30px rgba(0,0,0,0.5);
-    }
-
-    /* Contact Form */
-    form input, form textarea {
-      width: 100%;
-      padding: 12px;
-      margin-bottom: 15px;
-      border-radius: 10px;
-      border: none;
-    }
-    form textarea {
-      resize: none;
-    }
-    form button {
-      width: 100%;
-      background: linear-gradient(45deg, #00ff88, #0072ff);
-      padding: 15px;
-      border: none;
-      border-radius: 30px;
-      color: #fff;
-      font-size: 16px;
-      cursor: pointer;
-      transition: transform 0.3s;
-    }
-    form button:hover {
-      transform: scale(1.1);
-      background: linear-gradient(45deg, #00c6ff, #00ff88);
-    }
-
-    /* Footer */
-    footer {
-      background: rgba(0,0,0,0.7);
-      padding: 20px 0;
-      text-align: center;
-      color: #ccc;
-      margin-top: 40px;
-    }
-
-    /* Animations */
-    @keyframes shine {
-      0% { background-position: 0% 50%; }
-      100% { background-position: 100% 50%; }
-    }
-    @keyframes slideDown {
-      from { transform: translateY(-100%); }
-      to { transform: translateY(0); }
-    }
-
-    /* Floating WhatsApp Button */
-    .whatsapp {
-      position:floting;
-      bottom: 25px;
-      :left:top: ; 25px;
-      background: #25D366;
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-      cursor: pointer;
-      transition: transform 0.3s;
-      z-index: 100;
-    }
-    .whatsapp:hover {
-      transform: scale(1.2);
-    }
-    .whatsapp i {
-      font-size: 28px;
-      color: #fff;
-    }
-
-    @media (max-width:768px) {
-      header {
-        flex-direction: column;
-      }
-      header img {
-        margin-right: 0;
-        margin-bottom: 10px;
-      }
-    }
-  </style>
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#071a2e">
+<link rel="canonical" href="https://www.adboosttechnologies.digital/">
+<link rel="icon" type="image/png" href="AdBoost%20Logo.png">
+<link rel="apple-touch-icon" href="AdBoost%20Logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AdBoost Technologies">
+<meta property="og:title" content="AdBoost Technologies | Website, Mobile App &amp; Digital Marketing">
+<meta property="og:description" content="Professional website development, mobile app development, digital marketing and SEO to help your business grow online.">
+<meta property="og:url" content="https://www.adboosttechnologies.digital/">
+<meta property="og:image" content="https://www.adboosttechnologies.digital/AdBoost%20Logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AdBoost Technologies | Website, Mobile App &amp; Digital Marketing">
+<meta name="twitter:description" content="Professional website development, mobile app development, digital marketing and SEO to help your business grow online.">
+<meta name="twitter:image" content="https://www.adboosttechnologies.digital/AdBoost%20Logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"AdBoost Technologies","url":"https://www.adboosttechnologies.digital/","logo":"https://www.adboosttechnologies.digital/AdBoost%20Logo.png","email":"Adboosttechnologies@gmail.com","contactPoint":{"@type":"ContactPoint","telephone":"+91-9701718181","contactType":"customer service"},"sameAs":[]}
+</script>
+<style>
+:root{--navy:#071a2e;--navy2:#0b2a4a;--blue:#0072ff;--orange:#f97316;--green:#16a34a;--wa:#25d366;--ink:#17202a;--muted:#5b6b7a;--bg:#f5f8fc;--card:#fff;--line:#dfe8f2;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit}img{max-width:100%}.wrap{width:min(1120px,92%);margin:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;z-index:99}.skip:focus{left:12px;top:12px}
+header{position:sticky;top:0;z-index:50;background:rgba(7,26,46,.97);color:#fff;box-shadow:0 4px 24px rgba(0,0,0,.18)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;line-height:1.15}
+.brand img{width:58px;height:58px;object-fit:contain;background:#fff;border-radius:12px;padding:3px}
+.brand small{display:block;font-weight:600;color:#bcd7f5;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
+.menu{display:flex;gap:26px;align-items:center}.menu a{text-decoration:none;font-weight:600;color:#e6f0fa}.menu a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:999px;border:0;font-weight:800;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}.btn-wa{background:var(--wa);color:#06351a}.btn-primary{background:linear-gradient(135deg,var(--blue),#00a2ff);color:#fff;box-shadow:0 10px 24px rgba(0,114,255,.3)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}.btn-light{background:#fff;color:var(--navy)}
+.burger{display:none;background:none;border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:10px;padding:8px 12px;font-size:1.15rem;cursor:pointer}
+.hero{background:radial-gradient(900px 500px at 85% 10%,rgba(0,162,255,.45),transparent 60%),radial-gradient(700px 420px at 5% 95%,rgba(249,115,22,.35),transparent 60%),linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:76px 0 84px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.88rem}
+h1{font-size:clamp(2.15rem,5.4vw,3.9rem);line-height:1.08;margin:20px 0 18px;letter-spacing:-.02em}h1 .accent{color:#ffb25e}
+.lead{font-size:clamp(1.05rem,2vw,1.25rem);color:#d7e7f7;max-width:640px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}.ticks{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:12px 26px;color:#d7e7f7;font-weight:600}
+.ticks li::before{content:"\2713  ";color:var(--wa);font-weight:900}
+.logo-card{background:#fff;border-radius:26px;padding:26px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.logo-card img{width:min(330px,100%);height:auto}.logo-card p{color:var(--muted);margin:8px 0 0;font-weight:600}
+section{padding:78px 0}.section-head{max-width:720px;margin:0 auto 42px;text-align:center}
+.kicker{color:var(--blue);font-weight:900;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.15;margin:10px 0 12px;color:var(--navy)}
+.section-head p{color:var(--muted);font-size:1.06rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;box-shadow:0 8px 28px rgba(7,26,46,.06)}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(7,26,46,.12)}.card{transition:transform .2s,box-shadow .2s}
+.icon{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:1.65rem;margin-bottom:18px;background:#e8f2ff}
+.card:nth-child(2) .icon{background:#fff1e5}.card:nth-child(3) .icon{background:#e7f8ee}.card:nth-child(4) .icon{background:#f1eaff}.card:nth-child(5) .icon{background:#ffeef4}.card:nth-child(6) .icon{background:#fff8db}
+.card h3{margin:0 0 10px;color:var(--navy);font-size:1.25rem}.card p{color:var(--muted);margin:0 0 16px}
+.card ul{margin:0;padding-left:20px;color:var(--muted)}.card a{color:var(--blue);font-weight:800;text-decoration:none}.card a:hover{text-decoration:underline}
+.alt{background:#fff}.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split p{color:var(--muted)}.checklist{list-style:none;padding:0;margin:24px 0}.checklist li{padding:10px 0 10px 36px;position:relative;border-bottom:1px solid var(--line)}
+.checklist li::before{content:"\2713";position:absolute;left:0;top:9px;width:24px;height:24px;border-radius:50%;background:#e7f8ee;color:var(--green);display:grid;place-items:center;font-weight:900}
+.panel{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;border-radius:26px;padding:38px}.panel h3{margin-top:0;font-size:1.5rem}.panel p{color:#d7e7f7}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+.num{width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.1rem;margin-bottom:16px}
+.step h3{margin:0 0 8px;color:var(--navy)}.step p{color:var(--muted);margin:0}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:14px}summary{cursor:pointer;font-weight:800;color:var(--navy)}details p{color:var(--muted);margin-bottom:0}
+.cta{background:linear-gradient(135deg,var(--blue),#0057c2);color:#fff;text-align:center}.cta h2{color:#fff}.cta p{color:#dceeff;max-width:640px;margin:auto}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+.contact-card{background:var(--navy);color:#fff;border-radius:26px;padding:36px}.contact-card h3{margin-top:0;font-size:1.5rem}.contact-card p{color:#c9dcf0}
+.contact-line{display:block;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 18px;margin-top:14px;text-decoration:none;word-break:break-word}
+.contact-line strong{display:block;color:#fff}.contact-line span{color:#bcd7f5;font-size:.9rem}
+form{background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px;box-shadow:0 12px 36px rgba(7,26,46,.08)}
+label{display:block;font-weight:800;color:var(--navy);margin:0 0 7px}input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;font:inherit;margin-bottom:18px;background:#fbfdff}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(0,114,255,.25);border-color:var(--blue)}
+.form-note{color:var(--muted);font-size:.92rem}
+footer{background:var(--navy);color:#c9dcf0;padding:52px 0 28px}footer a{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}.footer-brand{display:flex;gap:14px;align-items:center;color:#fff;font-weight:800}
+.footer-brand img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:12px;padding:3px}
+footer h3{color:#fff;margin-top:0}footer ul{list-style:none;padding:0;margin:0}footer li{margin:9px 0}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:36px;padding-top:22px;text-align:center;font-size:.94rem}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;background:var(--wa);color:#06351a;text-decoration:none;font-weight:900;padding:15px 20px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.28);display:flex;gap:9px;align-items:center}
+.wa-float:hover{transform:translateY(-2px)}
+@media(max-width:900px){.hero-grid,.split,.contact-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.logo-card{max-width:440px;margin:auto;width:100%}}
+@media(max-width:680px){.burger{display:block}.menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;padding:18px 4%;gap:6px}.menu.open{display:flex}.menu a{padding:11px 8px}.menu .btn{margin-top:8px}.grid,.steps,.footer-grid{grid-template-columns:1fr}section{padding:56px 0}.hero{padding:52px 0 60px}.actions .btn{flex:1 1 100%}.brand img{width:50px;height:50px}.wa-float{right:14px;bottom:14px;padding:14px 17px}form,.contact-card,.panel{padding:26px 22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#home" aria-label="AdBoost Technologies home"><img src="AdBoost%20Logo.png" alt="AdBoost Technologies logo" width="58" height="58"><span>AdBoost Technologies<small>Grow your business online</small></span></a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open navigation menu">&#9776;</button>
+<nav class="menu" id="menu" aria-label="Main navigation">
+<a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
+<a class="btn btn-wa" href="https://wa.me/919701718181?text=Hello%20AdBoost%20Technologies%2C%20I%20would%20like%20to%20discuss%20my%20project." target="_blank" rel="noopener">WhatsApp us</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Website &bull; Mobile Apps &bull; Digital Marketing</span>
+<h1>We build digital experiences that help your business <span class="accent">grow.</span></h1>
+<p class="lead">AdBoost Technologies creates professional websites and mobile apps, and runs digital marketing that helps more customers find, trust and contact your business.</p>
+<div class="actions">
+<a class="btn btn-wa" href="https://wa.me/919701718181?text=Hello%20AdBoost%20Technologies%2C%20I%20would%20like%20to%20discuss%20my%20project." target="_blank" rel="noopener">&#128172; Chat on WhatsApp</a>
+<a class="btn btn-ghost" href="#services">Explore our services</a>
+</div>
+<ul class="ticks"><li>Mobile-friendly design</li><li>SEO-ready websites</li><li>Clear, friendly support</li></ul>
+</div>
+<div class="logo-card"><img src="AdBoost%20Logo.png" alt="AdBoost Technologies logo" width="330" height="330"><p>Your partner for websites, apps and online growth.</p></div>
+</div>
+</section>
 
-  <!-- Particles Background -->
-  <div id="particles-js"></div>
+<section id="services">
+<div class="wrap">
+<div class="section-head"><span class="kicker">What we do</span><h2>Services designed around your goals</h2><p>From your first website to ongoing marketing, choose the support your business needs today &mdash; and add more as you grow.</p></div>
+<div class="grid">
+<article class="card"><div class="icon" aria-hidden="true">&#127760;</div><h3>Website Development</h3><p>Fast, professional and mobile-friendly websites that present your business clearly and turn visitors into enquiries.</p><ul><li>Business and landing-page websites</li><li>Responsive, accessible design</li><li>Contact and WhatsApp integration</li></ul><p><a href="#contact">Start a website project &rarr;</a></p></article>
+<article class="card"><div class="icon" aria-hidden="true">&#128241;</div><h3>Mobile App Development</h3><p>User-friendly mobile apps that make it easier for customers to discover, book, buy from and stay connected with your business.</p><ul><li>Clear, intuitive user journeys</li><li>Design for phones and tablets</li><li>Built around your customers</li></ul><p><a href="#contact">Discuss your app idea &rarr;</a></p></article>
+<article class="card"><div class="icon" aria-hidden="true">&#128640;</div><h3>Digital Marketing</h3><p>Practical marketing campaigns that increase visibility, generate leads and support steady, measurable growth.</p><ul><li>Campaign planning and management</li><li>Lead-generation campaigns</li><li>Performance-focused improvements</li></ul><p><a href="#contact">Grow your reach &rarr;</a></p></article>
+<article class="card"><div class="icon" aria-hidden="true">&#128269;</div><h3>Search Engine Optimisation</h3><p>SEO foundations that help search engines understand your website and help the right customers find you.</p><ul><li>Keyword and content guidance</li><li>Technical and on-page SEO</li><li>Local search visibility</li></ul><p><a href="#contact">Improve your visibility &rarr;</a></p></article>
+<article class="card"><div class="icon" aria-hidden="true">&#128227;</div><h3>Social Media Marketing</h3><p>Consistent, on-brand social content and campaigns that keep your business visible and encourage enquiries.</p><ul><li>Content planning</li><li>Promotional campaigns</li><li>Audience engagement</li></ul><p><a href="#contact">Build your audience &rarr;</a></p></article>
+<article class="card"><div class="icon" aria-hidden="true">&#127919;</div><h3>Paid Advertising</h3><p>Targeted advertising that puts your offer in front of people who are actively looking for what you provide.</p><ul><li>Audience targeting</li><li>Ad creative and copy support</li><li>Landing pages that convert</li></ul><p><a href="#contact">Plan a campaign &rarr;</a></p></article>
+</div>
+</div>
+</section>
 
-  <!-- Header -->
-  <header>
-    <img src="AdBoost Logo.png" alt="AdBoost Technologies Logo">
-    <div class="header-text">
-      <h1>AdBoost Technologies</h1>
-      <p>Your Partner in Website, Mobile App Development & Digital Marketing</p>
-    </div>
-  </header>
+<section class="alt" id="about">
+<div class="wrap split">
+<div><span class="kicker">About AdBoost Technologies</span><h2>One team for your website, app and marketing</h2>
+<p>Your website, app and marketing should work together. We focus on clear design, straightforward communication and practical next steps, so you always know what is being built and why.</p>
+<ul class="checklist"><li><strong>Professional presentation</strong> that builds trust from the first visit.</li><li><strong>Mobile-first thinking</strong>, because most customers browse on their phones.</li><li><strong>SEO built in</strong>, with clear headings, metadata and fast-loading pages.</li><li><strong>Easy contact routes</strong>, including WhatsApp and email on every page.</li></ul>
+<a class="btn btn-primary" href="#contact">Tell us about your project</a></div>
+<div class="panel"><h3>Not sure where to start?</h3><p>Tell us what your business does and what you would like to achieve. We will help you identify the most useful first step &mdash; whether that is a new website, an app, better search visibility or a marketing campaign.</p><p><strong>WhatsApp:</strong> +91 9701718181<br><strong>Email:</strong> Adboosttechnologies@gmail.com</p><a class="btn btn-wa" href="https://wa.me/919701718181?text=Hello%20AdBoost%20Technologies%2C%20I%20need%20advice%20on%20where%20to%20start." target="_blank" rel="noopener">Ask for advice</a></div>
+</div>
+</section>
 
-  <!-- Navigation -->
-  <nav>
-    <a href="#hero">Home</a>
-    <a href="#services">Services</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<section id="process">
+<div class="wrap">
+<div class="section-head"><span class="kicker">How it works</span><h2>A simple, transparent process</h2><p>Four clear stages, from first conversation to launch and beyond.</p></div>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Discover</h3><p>We learn about your business, customers and goals.</p></div>
+<div class="step"><div class="num">2</div><h3>Plan &amp; design</h3><p>We agree the structure, content and design direction.</p></div>
+<div class="step"><div class="num">3</div><h3>Build &amp; refine</h3><p>We build, review with you and refine the details.</p></div>
+<div class="step"><div class="num">4</div><h3>Launch &amp; grow</h3><p>We launch, then support marketing and improvements.</p></div>
+</div>
+</div>
+</section>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <h2>We Boost Your Business 🚀</h2>
-    <p>Professional Websites, Mobile Apps & Digital Marketing</p>
-    <button onclick="document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth' });">Get a Free Quote</button>
-  </section>
+<section class="alt" id="faq">
+<div class="wrap">
+<div class="section-head"><span class="kicker">FAQs</span><h2>Frequently asked questions</h2></div>
+<details><summary>What services does AdBoost Technologies offer?</summary><p>We offer website development, mobile app development, digital marketing, SEO, social media marketing and paid advertising.</p></details>
+<details><summary>Will my website work well on mobile phones?</summary><p>Yes. We design responsively, so your website adapts to phones, tablets and desktop computers, with clear navigation and easy contact options.</p></details>
+<details><summary>How do I start a project?</summary><p>Message us on WhatsApp at +91 9701718181 or email Adboosttechnologies@gmail.com with a short description of your project. We will reply to discuss the next steps.</p></details>
+<details><summary>Can you help if I already have a website?</summary><p>Yes. We can review your existing website and discuss improvements to its design, content, search visibility and marketing.</p></details>
+</div>
+</section>
 
-  <!-- Services Section -->
-  <div class="container" id="services">
-    <h2 data-aos="fade-up">🚀 Our Services</h2>
-    <div class="services">
-      <div class="service" data-tilt data-aos="flip-left">
-        <h3><i class="fas fa-laptop-code"></i> Website Development</h3>
-        <p>Build modern, responsive, and user-friendly websites that represent your brand perfectly. From simple landing pages to complex e-commerce platforms, we create websites that drive traffic, engage visitors, and convert leads into customers.</p>
-      </div>
-      <div class="service" data-tilt data-aos="flip-right">
-        <h3><i class="fas fa-mobile-alt"></i> Mobile App Development</h3>
-        <p>Custom mobile applications for Android and iOS that deliver seamless user experiences. We help your business stay connected with customers, improve engagement, and enhance productivity with feature-rich and performance-optimized apps.</p>
-      </div>
-      <div class="service" data-tilt data-aos="flip-up">
-        <h3><i class="fas fa-bullhorn"></i> Digital Marketing</h3>
-        <p>Grow your business online with targeted digital marketing strategies. We run high-impact campaigns on Google, Facebook, Instagram, and optimize your website for SEO, helping you generate quality leads and measurable ROI.</p>
-      </div>
-    </div>
-  </div>
+<section class="cta">
+<div class="wrap"><h2>Ready to boost your business online?</h2><p>Start with a short WhatsApp message. Tell us what you need, and we will help you plan the next step.</p>
+<div class="actions" style="justify-content:center"><a class="btn btn-wa" href="https://wa.me/919701718181?text=Hello%20AdBoost%20Technologies%2C%20I%20am%20ready%20to%20discuss%20my%20project." target="_blank" rel="noopener">&#128172; Message +91 9701718181</a><a class="btn btn-light" href="mailto:Adboosttechnologies@gmail.com">Email us</a></div></div>
+</section>
 
-  <!-- About Section -->
-  <div class="container" id="about">
-    <h2 data-aos="fade-up">👨‍💻 About Us</h2>
-    <p data-aos="fade-up">
-      At AdBoost Technologies, we are passionate about transforming ideas into digital success stories. 
-      From designing sleek, responsive websites to developing high-performance mobile applications, 
-      we provide end-to-end solutions that help businesses thrive in the digital world. 
-      Our expert team also specializes in result-driven digital marketing campaigns, 
-      ensuring your brand reaches the right audience, generates quality leads, and achieves measurable growth. 
-      We combine creativity, technology, and strategy to deliver services that not only meet but exceed client expectations.
-    </p>
-  </div>
-
-  <!-- Contact Section with Form -->
-  <div class="container" id="contact">
-    <h2 data-aos="zoom-in">📞 Contact Us</h2>
-    <p data-aos="fade-up">Phone: +91 9701718181 | +44 7366656656 | Email: info@adboosttechnologies.digital</p>
-
-    <form id="contact-form" data-aos="fade-up">
-      <input type="text" name="name" placeholder="Your Name" required>
-      <input type="email" name="email" placeholder="Your Email" required>
-      <input type="tel" name="phone" placeholder="Your Phone Number" required>
-      <textarea name="message" placeholder="Your Message" required></textarea>
-      <button type="submit">Submit</button>
-    </form>
-  </div>
-
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 AdBoost Technologies. All Rights Reserved.</p>
-  </footer>
-
-  <!-- WhatsApp Floating Button -->
-  <div class="whatsapp" onclick="window.open('https://wa.me/919701718181', '_blank')">
-    <i class="fab fa-whatsapp"></i>
-  </div>
-
-  <!-- JS Libraries -->
-  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-
-  <script>
-    // ParticlesJS
-    particlesJS("particles-js", {
-      "particles": {
-        "number": { "value": 100 },
-        "size": { "value": 3 },
-        "move": { "speed": 2 },
-        "line_linked": { "enable": true, "distance": 120, "color": "#00ffcc" }
-      }
-    });
-
-    // Tilt Effect
-    VanillaTilt.init(document.querySelectorAll(".service, .testimonial-card"), {
-      max: 25,
-      speed: 400,
-      glare: true,
-      "max-glare": 0.3
-    });
-
-    // AOS Initialization
-    AOS.init({ duration: 1200 });
-
-    // Form Submission Handler (saves to Google Sheet)
-    document.getElementById('contact-form').addEventListener('submit', function(e) {
-      e.preventDefault();
-
-      const formData = {
-        name: this.name.value,
-        email: this.email.value,
-        phone: this.phone.value,
-        message: this.message.value
-      };
-
-      fetch("https://script.google.com/macros/s/AKfycbywuVOueEpR3bRabXvQmGZXYprtwaQINVmQUwoRRS0OB8u8heD53gn-C4P2n5ujqgYlag/exec", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData)
-      })
-      .then(res => res.json())
-      .then(data => {
-        if (data.result === "success") {
-          alert("✅ Thank you! Your message has been saved.");
-          this.reset();
-        } else {
-          alert("⚠️ Something went wrong: " + data.error);
-          console.error(data);
-        }
-      })
-      .catch(err => {
-        alert("❌ Request failed. Please try again later.");
-        console.error(err);
-      });
-    });
-  </script>
-  <!--Start of Tawk.to Script-->
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/691f0f4ebabaa119666c4db4/1jagl7imj';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();
+<section id="contact">
+<div class="wrap">
+<div class="section-head"><span class="kicker">Contact</span><h2>Let&rsquo;s discuss your project</h2><p>Use the form to prepare a WhatsApp message, or contact us directly using the details below.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><h3>Contact details</h3><p>We would love to hear about your business and what you would like to achieve.</p>
+<a class="contact-line" href="https://wa.me/919701718181" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+91 9701718181</strong></a>
+<a class="contact-line" href="tel:+919701718181"><span>Phone</span><strong>+91 9701718181</strong></a>
+<a class="contact-line" href="mailto:Adboosttechnologies@gmail.com"><span>Email</span><strong>Adboosttechnologies@gmail.com</strong></a>
+</div>
+<form id="enquiry-form">
+<label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required placeholder="e.g. Priya Sharma">
+<label for="service">Service you are interested in</label>
+<select id="service" name="service" required><option value="">Please choose</option><option>Website Development</option><option>Mobile App Development</option><option>Digital Marketing</option><option>Search Engine Optimisation (SEO)</option><option>Social Media Marketing</option><option>Paid Advertising</option><option>Not sure yet</option></select>
+<label for="message">Tell us about your project</label><textarea id="message" name="message" rows="5" required placeholder="What does your business do, and what would you like help with?"></textarea>
+<button class="btn btn-wa" type="submit" style="width:100%">&#128172; Send via WhatsApp</button>
+<p class="form-note">This opens WhatsApp with your message ready to send. Prefer email? Write to <a href="mailto:Adboosttechnologies@gmail.com">Adboosttechnologies@gmail.com</a>.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="footer-grid">
+<div><div class="footer-brand"><img src="AdBoost%20Logo.png" alt="AdBoost Technologies logo" width="64" height="64" loading="lazy"><span>AdBoost Technologies</span></div><p>Professional websites, mobile apps and digital marketing to help your business grow online.</p></div>
+<div><h3>Services</h3><ul><li><a href="#services">Website Development</a></li><li><a href="#services">Mobile App Development</a></li><li><a href="#services">Digital Marketing</a></li><li><a href="#services">SEO</a></li></ul></div>
+<div><h3>Contact</h3><ul><li><a href="https://wa.me/919701718181" target="_blank" rel="noopener">WhatsApp: +91 9701718181</a></li><li><a href="tel:+919701718181">Call: +91 9701718181</a></li><li><a href="mailto:Adboosttechnologies@gmail.com">Adboosttechnologies@gmail.com</a></li></ul></div>
+</div>
+<p class="copy">&copy; <span id="year">2026</span> AdBoost Technologies. All rights reserved.</p>
+</div>
+</footer>
+<a class="wa-float" href="https://wa.me/919701718181?text=Hello%20AdBoost%20Technologies%2C%20I%20would%20like%20to%20discuss%20my%20project." target="_blank" rel="noopener" aria-label="Chat with AdBoost Technologies on WhatsApp">&#128172; WhatsApp</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',function(){var open=menu.classList.toggle('open');burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');});
+menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+document.getElementById('enquiry-form').addEventListener('submit',function(e){e.preventDefault();var name=document.getElementById('name').value.trim(),service=document.getElementById('service').value,message=document.getElementById('message').value.trim();var text='Hello AdBoost Technologies, I am '+name+'. I am interested in '+service+'. '+message;window.open('https://wa.me/919701718181?text='+encodeURIComponent(text),'_blank','noopener');});
 </script>
-<!--End of Tawk.to Script-->
 </body>
 </html>
